@@ -1,0 +1,20 @@
+.container {
+  text-align: center;
+  padding: 5px;
+  background-color: #f1f5f8;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.count {
+  color: #c20a72;
+}
+.button {
+  color: white;
+  width: 100px;
+  background-color: rgb(57, 89, 164);
+ 
+}
